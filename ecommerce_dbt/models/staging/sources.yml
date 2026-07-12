@@ -1,0 +1,12 @@
+version: 2
+#Telling dbt where our RAW data lives (Sources)
+sources:
+  - name: ecommerce_raw
+    database: ECOMMERCE_DW
+    schema: RAW
+    tables:
+      - name: raw_users
+      - name: raw_products
+      - name: raw_categories
+      - name: raw_orders
+
